@@ -37,6 +37,20 @@ Further information for the auction on NextMillennium side is generated automati
 
 For video ad requests, we recommend that you configure the `mediaTypes.video` parameters in your Ad Units ([https://docs.prebid.org/dev-docs/adunit-reference.html#video](https://docs.prebid.org/dev-docs/adunit-reference.html#video)).
 
+### Configuring the use of storages
+
+We recommend that you allow our adapter to use the storage on your website page, we need them to work with our adapter. From Prebidjs version 7.x and higher, for the parameter `pbjs.bidderSettings.nextMillennium.storageAllowed` default value is `false'.
+
+**Example:**
+
+```javascript
+pbjs.bidderSettings = {
+    nextMillennium: {
+        storageAllowed: true
+    }
+}
+```
+
 ### Additional options
 
 #### disabledSendingStatisticData
